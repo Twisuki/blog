@@ -1,0 +1,1 @@
+import{r as e}from"./chunk-ZUNWM646-DuTAMXj2.js";export{e as createArchitectureServices};
