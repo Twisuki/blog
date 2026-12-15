@@ -64,38 +64,38 @@ titles:
 
 <!--WAKA_BLOG_SYNC_START-->
 
-<!--WAKA_ORIGIN_TIME_WEEK:43681.522127-->
-<!--WAKA_ORIGIN_TIME_ALL:6089000.718236-->
-<!--WAKA_ORIGIN_LINES_WEEK:37636-->
-<!--WAKA_ORIGIN_LINES_ALL:1401398-->
+<!--WAKA_ORIGIN_TIME_WEEK:40066.291735-->
+<!--WAKA_ORIGIN_TIME_ALL:6094736.599564-->
+<!--WAKA_ORIGIN_LINES_WEEK:37027-->
+<!--WAKA_ORIGIN_LINES_ALL:1402807-->
 
 This Week:
-![Code Time](https://img.shields.io/badge/Code%20Time-12%20hrs%208%20mins-blue?style=flat)
-![Lines of code](https://img.shields.io/badge/Lines%20of%20Code-37.64k-aqua?style=flat)
+![Code Time](https://img.shields.io/badge/Code%20Time-11%20hrs%207%20mins-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/Lines%20of%20Code-37.03k-aqua?style=flat)
 
 From Hello World:
-![Code Time](https://img.shields.io/badge/Code%20Time-1%2C691%20hrs%2023%20mins-green?style=flat)
-![Lines of code](https://img.shields.io/badge/Lines%20of%20Code-1%2C401.40k-lime?style=flat)
+![Code Time](https://img.shields.io/badge/Code%20Time-1%2C692%20hrs%2058%20mins-green?style=flat)
+![Lines of code](https://img.shields.io/badge/Lines%20of%20Code-1%2C402.81k-lime?style=flat)
 
 ```text
 Top Languages This Week:
 
-- Other                 18 hrs 19 mins   ███████████████░░░░░░░░░░ 60.16 %
-- TypeScript            6 hrs 21 mins    █████░░░░░░░░░░░░░░░░░░░░ 20.86 %
-- Markdown              3 hrs 44 mins    ███░░░░░░░░░░░░░░░░░░░░░░ 12.27 %
-- CSS                   47 mins          █░░░░░░░░░░░░░░░░░░░░░░░░  2.62 %
-- JSON                  15 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░  0.84 %
+- Other                 22 hrs 12 mins   █████████████████░░░░░░░░ 66.61 %
+- TypeScript            6 hrs 44 mins    █████░░░░░░░░░░░░░░░░░░░░ 20.23 %
+- Markdown              2 hrs 12 mins    ██░░░░░░░░░░░░░░░░░░░░░░░  6.65 %
+- CSS                   48 mins          █░░░░░░░░░░░░░░░░░░░░░░░░  2.43 %
+- YAML                  18 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░  0.91 %
 
 And Top Editors:
 
-- Pi                    16 hrs 47 mins   ██████████████░░░░░░░░░░░ 55.12 %
-- WebStorm              8 hrs 17 mins    ███████░░░░░░░░░░░░░░░░░░ 27.20 %
-- Neovim                2 hrs 17 mins    ██░░░░░░░░░░░░░░░░░░░░░░░  7.50 %
-- VS Code               2 hrs 8 mins     ██░░░░░░░░░░░░░░░░░░░░░░░  7.01 %
-- Excel                 45 mins          █░░░░░░░░░░░░░░░░░░░░░░░░  2.47 %
+- Pi                    20 hrs 46 mins   ████████████████░░░░░░░░░ 62.32 %
+- WebStorm              8 hrs 16 mins    ██████░░░░░░░░░░░░░░░░░░░ 24.80 %
+- VS Code               1 hr 42 mins     █░░░░░░░░░░░░░░░░░░░░░░░░  5.12 %
+- Neovim                1 hr 37 mins     █░░░░░░░░░░░░░░░░░░░░░░░░  4.87 %
+- Excel                 45 mins          █░░░░░░░░░░░░░░░░░░░░░░░░  2.26 %
 ```
 
-Last Updated on 2026-12-14 11:49:26 UTC
+Last Updated on 2026-12-15 17:50:11 UTC
 
 <!--WAKA_BLOG_SYNC_END-->
 
